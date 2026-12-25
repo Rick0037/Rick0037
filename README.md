@@ -1,4 +1,4 @@
-- 👋 Hi, I’m Ruixuan Shen @Rick0037 a Cpp developer now transform to AI Infra.  
+- 👋 Hi, I’m Ruixuan Shen @Rick0037 a AI Infra Cpp developer   
 - 🌱 I earned my master’s degree from Harbin Institute of Technology, Shenzhen. 
 - 💞️ I have been working at Dji -> ZYT -> JD specializing in autonomous driving.
 - 👀 I’m interested in LLM Infer, C++, Cuda, Python in Linux.
