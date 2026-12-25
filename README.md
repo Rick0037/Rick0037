@@ -2,4 +2,4 @@
 - 🌱 I earned my master’s degree from Harbin Institute of Technology, Shenzhen. 
 - 💞️ I have been working at Dji -> ZYT -> JD specializing in autonomous driving.
 - 👀 I’m interested in LLM Infer, C++, Cuda, Python in Linux.
-- 📫 You can teach me by mailing to 19s053048@stu.hit.edu.cn.  
+- 📫 You can teach me by mailing to aa501086@vip.qq.com.  
